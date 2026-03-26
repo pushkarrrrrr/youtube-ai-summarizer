@@ -1,0 +1,6 @@
+Flask>=3.0.0
+Flask-Cors>=4.0.0
+youtube-transcript-api>=1.2.4
+transformers>=5.0.0
+torch>=2.0.0
+gunicorn==21.2.0

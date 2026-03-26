@@ -1,0 +1,23 @@
+# Environment Variables
+.env
+.flaskenv
+
+# Virtual Environments
+env/
+venv/
+venv_mac/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
